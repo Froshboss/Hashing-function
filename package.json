@@ -1,0 +1,21 @@
+{
+  "name": "merkle-root-hashing",
+  "version": "1.0.0",
+  "description": "Merkle root implementation with SHA-256 and Keccak-256 support",
+  "main": "merkleRoot.js",
+  "scripts": {
+    "test": "node example.js",
+    "demo": "node example.js"
+  },
+  "keywords": [
+    "merkle",
+    "merkle-tree",
+    "merkle-root",
+    "sha256",
+    "keccak256",
+    "blockchain",
+    "hashing"
+  ],
+  "author": "",
+  "license": "MIT"
+}
