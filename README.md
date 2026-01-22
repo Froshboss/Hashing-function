@@ -1,3 +1,7 @@
+# Link to the first assignment
+
+https://hackmd.io/@tHaNsCezTZSQiEIAn1CtjA/HJ1vInABZg
+
 # Merkle Root Implementation
 
 A simple and clean JavaScript implementation for calculating Merkle roots of transactions using SHA-256 and Keccak-256 hashing algorithms.
@@ -138,3 +142,4 @@ node example.js
 ## License
 
 MIT
+
