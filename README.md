@@ -139,7 +139,5 @@ node example.js
 - Different hashing algorithms produce different roots for the same transactions
 - The Merkle root changes if any transaction changes
 
-## License
 
-MIT
 
